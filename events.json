@@ -1,0 +1,18 @@
+[
+  {
+    "year": "2023",
+    "title": "Diwali Festival",
+    "description": "Celebration of lights in India with fireworks, sweets, and decorations.",
+    "imageURL": "images/diwali.jpeg",
+    "category": "Festival"
+  },
+  {
+    "year": "2024",
+    "title": "Holi Festival",
+    "description": "Festival of colors with water balloons and colored powders.",
+    "imageURL": "images/holi.jpeg",
+    "category": "Festival"
+  }
+]
+
+

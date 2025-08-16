@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Indian Festival Timeline</title>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Indian Festival Timeline</h1>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#2023">2023 - Diwali Festival</a></li>
+      <li><a href="#2024">2024 - Holi Festival</a></li>
+      <!-- More links will be added dynamically if needed -->
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <section id="timeline" aria-label="Festival Timeline">
+      <!-- Events will be injected here by JS -->
+      <!-- Example structure (this will be generated dynamically later):
+      <article id="2023">
+        <h2>2023 - Diwali Festival</h2>
+        <p>Celebration of lights in India with fireworks, sweets, and decorations.</p>
+        <figure>
+          <img src="/images/diwali.jpeg" alt="Diwali celebration with lights">
+          <figcaption>Diwali - Festival of Lights</figcaption>
+        </figure>
+      </article>
+      -->
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" aria-hidden="true"></div>
+
+  <!-- Load compiled JS -->
+  <script type="module" src="./dist/index.js"></script>
+
+  <!-- Inline fetch test (optional, can remove later) -->
+  <script>
+    fetch("./events.json")
+      .then((res) => res.json())
+      .then((data) => console.log(data));
+  </script>
+</body>
+</html>
