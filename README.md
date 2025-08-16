@@ -3,7 +3,7 @@
 A simple interactive timeline of Indian festivals built with HTML, CSS, and TypeScript.
 This project showcases the cultural richness of India by listing major festivals month-wise with descriptions and images.
 
-# Features
+
 
 # Timeline view of Indian festivals.
 
